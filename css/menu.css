@@ -72,3 +72,14 @@
 .combo-table thead { background-color: var(--obsidian); color: var(--amber); }
 .combo-table tbody tr:nth-child(even) { background-color: #faf6f0; }
 .combo-table tbody tr:hover { background-color: var(--stone); }
+
+#cookies,
+#cakes,
+#coffees,
+#combos {
+  scroll-margin-top: 84px;
+}
+
+#combos .table-wrapper {
+  border-top: 3px solid var(--amber);
+}

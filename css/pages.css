@@ -75,3 +75,13 @@
 }
 .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--amber); background-color: var(--surface); }
 .btn-submit { width: 100%; margin-top: 6px; }
+
+#our-story,
+#contact-section {
+  scroll-margin-top: 84px;
+}
+
+#full-name:focus,
+#email:focus {
+  box-shadow: 0 0 0 3px rgba(212, 137, 74, 0.16);
+}

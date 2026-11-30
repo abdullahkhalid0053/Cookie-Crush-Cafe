@@ -112,3 +112,6 @@
 .combo-text p { color: var(--muted-dark); max-width: 560px; font-size: 0.96rem; }
 .combo-cta { text-align: right; flex-shrink: 0; }
 .combo-price { display: block; font-family: var(--font-serif); font-size: 2.6rem; font-weight: 700; color: var(--amber); margin-bottom: 12px; }
+
+#hero-banner { position: relative; }
+#weekend-combo { scroll-margin-top: 84px; }
