@@ -36,14 +36,30 @@ Cookie-Crush-Cafe/
 └── README.md
 ```
 
+## Responsive Design
+The website adapts cleanly across screen sizes via modular media queries in `css/responsive.css`:
+* **Desktop (`> 960px`):** Multi-column product grids, 4-column menu layout, and side-by-side About/Contact layouts.
+* **Tablet (`≤ 960px`):** 2-column grids for cards and footer sections, with stacked About and Contact layouts.
+* **Mobile (`≤ 640px`):** Single-column card stacking, wrapped navigation links, and scaled hero typography.
+
+## How to Run Locally
+No build tools or server setup are required since the project uses pure HTML5 and CSS3:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/abdullahkhalid0053/Cookie-Crush-Cafe.git
+   ```
+2. Open the `Cookie-Crush-Cafe` folder and double-click `index.html` to launch it in any web browser.
+3. Or browse the live deployed version directly: [https://abdullahkhalid0053.github.io/Cookie-Crush-Cafe/](https://abdullahkhalid0053.github.io/Cookie-Crush-Cafe/)
+
+## Group Members
+* **Abdullah Khalid** (26F-0053) — Team Leader *(About Us & Contact pages)*
+* **Airij Arif** (26F-0036) *(Menu page & party combo pricing table)*
+* **Rana Muhammad Hassan** (26F-0016) *(Home page & café layout)*
+
 ## Academic Project Information
 * **Project:** Cookie Crush — Bakery & Café Website
 * **Course:** Applications of Information & Communication Technologies (ICT)
 * **Institution:** National University of Computer & Emerging Sciences (FAST-NUCES), Chiniot–Faisalabad Campus
-* **Group Members:**
-  * Abdullah Khalid (26F-0053) — Team Leader
-  * Airij Arif (26F-0036)
-  * Rana Muhammad Hassan (26F-0016)
 * **Submission Date:** 6 December 2026
 * **Live Website:** https://abdullahkhalid0053.github.io/Cookie-Crush-Cafe/
 * **Restrictions Met:** HTML5 + CSS3 only, zero JavaScript, four linked pages, modular external stylesheets (`css/`).
