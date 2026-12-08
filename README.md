@@ -27,10 +27,11 @@ Cookie-Crush-Cafe/
 │   ├── pages.css
 │   └── responsive.css
 ├── images/
-│   ├── home/         hero-bakery.jpg, chunk-cookie.jpg, velvet-cake.jpg, caramel-latte.jpg
+│   ├── home/         hero-aesthetic.jpg, chunk-cookie.jpg, velvet-cake.jpg, caramel-latte.jpg
 │   ├── menu/         lotus-cookie.jpg, oatmeal-raisin.jpg, pistachio-cookie.jpg,
 │   │                 berry-cheesecake.jpg, carrot-cake.jpg, fudge-cake.jpg,
 │   │                 cappuccino.jpg, cold-brew.jpg, iced-mocha.jpg
+│   ├── banners/      menu-banner.jpg, about-banner.jpg, contact-banner.jpg
 │   ├── about/        bakery-story.jpg
 │   └── logo.png
 └── README.md
