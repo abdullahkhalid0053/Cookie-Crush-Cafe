@@ -9,6 +9,11 @@
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+  <input type="checkbox" id="cart-drawer-toggle" class="cart-drawer-toggle">
+  <input type="checkbox" id="cart-home-1" class="cart-toggle">
+  <input type="checkbox" id="cart-home-2" class="cart-toggle">
+  <input type="checkbox" id="cart-home-3" class="cart-toggle">
+  <input type="checkbox" id="cart-home-4" class="cart-toggle">
   <header class="site-header">
     <div class="container nav-wrapper">
       <a href="index.html" class="logo">
@@ -21,6 +26,7 @@
           <li><a href="menu.html">Menu</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><label for="cart-drawer-toggle" class="cart-nav-btn">Cart <span class="cart-count"></span></label></li>
         </ul>
       </nav>
     </div>
@@ -60,7 +66,7 @@
             <div class="card-body">
               <h3>Double Chocolate Chunk Cookie</h3>
               <p>Crisp caramelized edges with a molten dark Belgian chocolate center and flaky sea salt.</p>
-              <div class="card-meta"><span class="price">Rs 980</span><a href="menu.html#cookies" class="card-link">View Cookies &rarr;</a></div>
+              <div class="card-meta"><span class="price">$3.50</span><label for="cart-home-1" class="add-cart-btn"><span class="add-lbl">+ Add to Cart</span><span class="added-lbl">Added &#10003;</span></label></div>
             </div>
           </article>
           <article class="product-card">
@@ -71,7 +77,7 @@
             <div class="card-body">
               <h3>Red Velvet Cream Cake</h3>
               <p>Velvety crimson cocoa sponge layered with whipped Madagascar vanilla cream cheese.</p>
-              <div class="card-meta"><span class="price">Rs 1610 / slice</span><a href="menu.html#cakes" class="card-link">View Cakes &rarr;</a></div>
+              <div class="card-meta"><span class="price">$5.75 / slice</span><label for="cart-home-2" class="add-cart-btn"><span class="add-lbl">+ Add to Cart</span><span class="added-lbl">Added &#10003;</span></label></div>
             </div>
           </article>
           <article class="product-card">
@@ -82,7 +88,7 @@
             <div class="card-body">
               <h3>Caramel Sea Salt Latte</h3>
               <p>Double-shot single-origin espresso with silky microfoam and house burnt-caramel reduction.</p>
-              <div class="card-meta"><span class="price">Rs 1260</span><a href="menu.html#coffees" class="card-link">View Coffees &rarr;</a></div>
+              <div class="card-meta"><span class="price">$4.50</span><label for="cart-home-3" class="add-cart-btn"><span class="add-lbl">+ Add to Cart</span><span class="added-lbl">Added &#10003;</span></label></div>
             </div>
           </article>
         </div>
@@ -124,8 +130,11 @@
           <p>Enjoy any 4 warm artisan cookies, 2 generous celebration cake slices, and 2 specialty coffees crafted to order.</p>
         </div>
         <div class="combo-cta">
-          <span class="combo-price">Rs 5597</span>
-          <a href="menu.html#combos" class="btn btn-primary">Explore Combos</a>
+          <span class="combo-price">$19.99</span>
+          <div class="combo-actions">
+            <label for="cart-home-4" class="add-cart-btn"><span class="add-lbl">+ Add to Cart</span><span class="added-lbl">Added &#10003;</span></label>
+            <a href="menu.html#combos" class="btn btn-outline">Explore Combos</a>
+          </div>
         </div>
       </div>
     </section>
@@ -158,7 +167,7 @@
       </div>
       <div class="footer-col">
         <h4>Contact Us</h4>
-        <p>DHA Phase 8, Lahore</p>
+        <p>42 Baker Street, Sweetwater</p>
         <p>hello@cookiecrushbakery.com</p>
         <p>042-5550199</p>
       </div>
@@ -167,5 +176,40 @@
       <p>&copy; 2026 Cookie Crush Bakery &amp; Caf&eacute;. All rights reserved.</p>
     </div>
   </footer>
+
+  <label for="cart-drawer-toggle" class="cart-backdrop" aria-label="Close Cart"></label>
+  <aside class="cart-drawer" aria-label="Shopping Cart">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <label for="cart-drawer-toggle" class="cart-close" aria-label="Close Cart">&times;</label>
+    </div>
+    <div class="cart-items">
+      <p class="cart-empty">Your cart is empty. Click <strong>+ Add to Cart</strong> on any treat to add it here.</p>
+      <div class="cart-item" id="drawer-home-1">
+        <img src="images/home/chunk-cookie.jpg" alt="Double Chocolate Chunk Cookie" class="cart-thumb">
+        <div class="cart-item-info"><strong>Double Chocolate Chunk</strong><span>$3.50</span></div>
+        <label for="cart-home-1" class="cart-remove">Remove</label>
+      </div>
+      <div class="cart-item" id="drawer-home-2">
+        <img src="images/home/velvet-cake.jpg" alt="Red Velvet Cream Cake" class="cart-thumb">
+        <div class="cart-item-info"><strong>Red Velvet Cream Cake</strong><span>$5.75</span></div>
+        <label for="cart-home-2" class="cart-remove">Remove</label>
+      </div>
+      <div class="cart-item" id="drawer-home-3">
+        <img src="images/home/caramel-latte.jpg" alt="Caramel Sea Salt Latte" class="cart-thumb">
+        <div class="cart-item-info"><strong>Caramel Sea Salt Latte</strong><span>$4.50</span></div>
+        <label for="cart-home-3" class="cart-remove">Remove</label>
+      </div>
+      <div class="cart-item" id="drawer-home-4">
+        <img src="images/home/hero-bakery.jpg" alt="Weekend Bakery Combo" class="cart-thumb">
+        <div class="cart-item-info"><strong>Weekend Bakery Combo</strong><span>$19.99</span></div>
+        <label for="cart-home-4" class="cart-remove">Remove</label>
+      </div>
+    </div>
+    <div class="cart-drawer-footer">
+      <p class="cart-note">Selected items: <span class="cart-count"></span></p>
+      <a href="contact.html" class="btn btn-primary cart-checkout-btn">Proceed to Order &rarr;</a>
+    </div>
+  </aside>
 </body>
 </html>
