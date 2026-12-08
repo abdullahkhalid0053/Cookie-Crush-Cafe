@@ -22,6 +22,10 @@
   .combo-cta {
     text-align: left;
   }
+
+  .combo-actions {
+    justify-content: flex-start;
+  }
 }
 
 @media (max-width: 640px) {
@@ -52,5 +56,9 @@
   .team-grid,
   .values-row {
     grid-template-columns: 1fr;
+  }
+
+  .cart-drawer {
+    width: 100%;
   }
 }

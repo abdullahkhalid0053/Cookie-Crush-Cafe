@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   background: linear-gradient(100deg, rgba(14, 10, 8, 0.92) 0%, rgba(18, 14, 12, 0.72) 55%, rgba(18, 14, 12, 0.35) 100%),
-    url("../images/home/hero-aesthetic.jpg") center / cover no-repeat;
+    url("../images/home/hero-bakery.jpg") center / cover no-repeat;
   color: var(--cream);
   padding: 96px 0 64px 0;
 }
@@ -112,6 +112,38 @@
 .combo-text p { color: var(--muted-dark); max-width: 560px; font-size: 0.96rem; }
 .combo-cta { text-align: right; flex-shrink: 0; }
 .combo-price { display: block; font-family: var(--font-serif); font-size: 2.6rem; font-weight: 700; color: var(--amber); margin-bottom: 12px; }
+.combo-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end; align-items: center; }
 
 #hero-banner { position: relative; }
 #weekend-combo { scroll-margin-top: 84px; }
+
+/* Home Page Pure CSS Add-to-Cart Checked States */
+#cart-home-1:checked ~ main label[for="cart-home-1"],
+#cart-home-2:checked ~ main label[for="cart-home-2"],
+#cart-home-3:checked ~ main label[for="cart-home-3"],
+#cart-home-4:checked ~ main label[for="cart-home-4"] {
+  background-color: var(--espresso-deep);
+  color: var(--amber);
+  border-color: var(--espresso-deep);
+}
+
+#cart-home-1:checked ~ main label[for="cart-home-1"] .add-lbl,
+#cart-home-2:checked ~ main label[for="cart-home-2"] .add-lbl,
+#cart-home-3:checked ~ main label[for="cart-home-3"] .add-lbl,
+#cart-home-4:checked ~ main label[for="cart-home-4"] .add-lbl {
+  display: none;
+}
+
+#cart-home-1:checked ~ main label[for="cart-home-1"] .added-lbl,
+#cart-home-2:checked ~ main label[for="cart-home-2"] .added-lbl,
+#cart-home-3:checked ~ main label[for="cart-home-3"] .added-lbl,
+#cart-home-4:checked ~ main label[for="cart-home-4"] .added-lbl {
+  display: inline;
+}
+
+#cart-home-1:checked ~ .cart-drawer #drawer-home-1,
+#cart-home-2:checked ~ .cart-drawer #drawer-home-2,
+#cart-home-3:checked ~ .cart-drawer #drawer-home-3,
+#cart-home-4:checked ~ .cart-drawer #drawer-home-4 {
+  display: flex;
+}

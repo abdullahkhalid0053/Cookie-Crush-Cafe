@@ -83,3 +83,82 @@
 #combos .table-wrapper {
   border-top: 3px solid var(--amber);
 }
+
+/* Menu Page Pure CSS Add-to-Cart Checked States */
+#cart-item-1:checked ~ main label[for="cart-item-1"],
+#cart-item-2:checked ~ main label[for="cart-item-2"],
+#cart-item-3:checked ~ main label[for="cart-item-3"],
+#cart-item-4:checked ~ main label[for="cart-item-4"],
+#cart-item-5:checked ~ main label[for="cart-item-5"],
+#cart-item-6:checked ~ main label[for="cart-item-6"],
+#cart-item-7:checked ~ main label[for="cart-item-7"],
+#cart-item-8:checked ~ main label[for="cart-item-8"],
+#cart-item-9:checked ~ main label[for="cart-item-9"],
+#cart-item-10:checked ~ main label[for="cart-item-10"],
+#cart-item-11:checked ~ main label[for="cart-item-11"],
+#cart-item-12:checked ~ main label[for="cart-item-12"],
+#cart-combo-1:checked ~ main label[for="cart-combo-1"],
+#cart-combo-2:checked ~ main label[for="cart-combo-2"],
+#cart-combo-3:checked ~ main label[for="cart-combo-3"],
+#cart-combo-4:checked ~ main label[for="cart-combo-4"] {
+  background-color: var(--espresso-deep);
+  color: var(--amber);
+  border-color: var(--espresso-deep);
+}
+
+#cart-item-1:checked ~ main label[for="cart-item-1"] .add-lbl,
+#cart-item-2:checked ~ main label[for="cart-item-2"] .add-lbl,
+#cart-item-3:checked ~ main label[for="cart-item-3"] .add-lbl,
+#cart-item-4:checked ~ main label[for="cart-item-4"] .add-lbl,
+#cart-item-5:checked ~ main label[for="cart-item-5"] .add-lbl,
+#cart-item-6:checked ~ main label[for="cart-item-6"] .add-lbl,
+#cart-item-7:checked ~ main label[for="cart-item-7"] .add-lbl,
+#cart-item-8:checked ~ main label[for="cart-item-8"] .add-lbl,
+#cart-item-9:checked ~ main label[for="cart-item-9"] .add-lbl,
+#cart-item-10:checked ~ main label[for="cart-item-10"] .add-lbl,
+#cart-item-11:checked ~ main label[for="cart-item-11"] .add-lbl,
+#cart-item-12:checked ~ main label[for="cart-item-12"] .add-lbl,
+#cart-combo-1:checked ~ main label[for="cart-combo-1"] .add-lbl,
+#cart-combo-2:checked ~ main label[for="cart-combo-2"] .add-lbl,
+#cart-combo-3:checked ~ main label[for="cart-combo-3"] .add-lbl,
+#cart-combo-4:checked ~ main label[for="cart-combo-4"] .add-lbl {
+  display: none;
+}
+
+#cart-item-1:checked ~ main label[for="cart-item-1"] .added-lbl,
+#cart-item-2:checked ~ main label[for="cart-item-2"] .added-lbl,
+#cart-item-3:checked ~ main label[for="cart-item-3"] .added-lbl,
+#cart-item-4:checked ~ main label[for="cart-item-4"] .added-lbl,
+#cart-item-5:checked ~ main label[for="cart-item-5"] .added-lbl,
+#cart-item-6:checked ~ main label[for="cart-item-6"] .added-lbl,
+#cart-item-7:checked ~ main label[for="cart-item-7"] .added-lbl,
+#cart-item-8:checked ~ main label[for="cart-item-8"] .added-lbl,
+#cart-item-9:checked ~ main label[for="cart-item-9"] .added-lbl,
+#cart-item-10:checked ~ main label[for="cart-item-10"] .added-lbl,
+#cart-item-11:checked ~ main label[for="cart-item-11"] .added-lbl,
+#cart-item-12:checked ~ main label[for="cart-item-12"] .added-lbl,
+#cart-combo-1:checked ~ main label[for="cart-combo-1"] .added-lbl,
+#cart-combo-2:checked ~ main label[for="cart-combo-2"] .added-lbl,
+#cart-combo-3:checked ~ main label[for="cart-combo-3"] .added-lbl,
+#cart-combo-4:checked ~ main label[for="cart-combo-4"] .added-lbl {
+  display: inline;
+}
+
+#cart-item-1:checked ~ .cart-drawer #drawer-item-1,
+#cart-item-2:checked ~ .cart-drawer #drawer-item-2,
+#cart-item-3:checked ~ .cart-drawer #drawer-item-3,
+#cart-item-4:checked ~ .cart-drawer #drawer-item-4,
+#cart-item-5:checked ~ .cart-drawer #drawer-item-5,
+#cart-item-6:checked ~ .cart-drawer #drawer-item-6,
+#cart-item-7:checked ~ .cart-drawer #drawer-item-7,
+#cart-item-8:checked ~ .cart-drawer #drawer-item-8,
+#cart-item-9:checked ~ .cart-drawer #drawer-item-9,
+#cart-item-10:checked ~ .cart-drawer #drawer-item-10,
+#cart-item-11:checked ~ .cart-drawer #drawer-item-11,
+#cart-item-12:checked ~ .cart-drawer #drawer-item-12,
+#cart-combo-1:checked ~ .cart-drawer #drawer-combo-1,
+#cart-combo-2:checked ~ .cart-drawer #drawer-combo-2,
+#cart-combo-3:checked ~ .cart-drawer #drawer-combo-3,
+#cart-combo-4:checked ~ .cart-drawer #drawer-combo-4 {
+  display: flex;
+}
